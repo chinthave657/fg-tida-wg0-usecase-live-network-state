@@ -11,44 +11,21 @@
 
 .. _chapter-overview:
 
-.. only:: html
-
-    .. admonition:: This is a document template
-        :class: tip
-
-        Replace the ``<placeholders>`` and the *lorem ipsum* text throughout with
-        your own content. This landing page is the document's front matter:
-
-        * **Abstract**, **History**, **Authors**, **Keywords** and **Foreword**
-          are standard front-matter sections — keep them and fill them in.
-        * **Chapters 1–4** demonstrate the authoring system (text, figures,
-          tables, diagrams, and API references). Read them, then replace their
-          content with your specification.
-
-        This notice appears on the web version only; it is excluded from the
-        published PDF. See the project ``CONTRIBUTING`` guide for how to build and publish.
-
-Title of this document
-========================
+AI agents changing live state in an operator network
+====================================================
 
 .. only:: html
 
-    **<subtitle of this document>**
+    **Bounded authority, action-bound approval, pre-change checks and rollback**
 
 .. raw:: latex
 
-    \begin{center}\textbf{<subtitle of this document>}\end{center}
+    \begin{center}\textbf{Bounded authority, action-bound approval, pre-change checks and rollback}\end{center}
 
 Abstract
 --------
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
-fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-culpa qui officia deserunt mollit anim id est laborum.
+This contribution proposes a WG0 use case in which AI agents change live state in an operator network: one agent detects an anomaly, a second proposes a configuration change, and a third applies it to network elements. It identifies what the enforcement point cannot check today and states seven requirements: a declared scope of authority for each agent, an operator approval bound to one specific action, validation against current network state before the change, rollback of a committed change, detection of conflicting changes between agents, an auditable record of which agent acted on whose authority, and event notification during long-running work. The same text is filed as issue 65 in the WG0 use-cases repository.
 
 History
 -------
@@ -62,15 +39,11 @@ History
       - Approval
       - Focus Group
       - Working Group
-    * - <version>
-      - <title>
-      - <date>
+    * - 0.1
+      - AI agents changing live state in an operator network: bounded authority, action-bound approval, pre-change checks and rollback
+      - Submitted, not yet adopted
       - TIDA
-      - <acronym>
-
-To access this Document as a PDF, open the published documentation site in your web
-browser and click the PDF download link, or navigate directly to
-https://debora-com.github.io/CUTEspecs/specification.pdf.
+      - WG0 (UCT)
 
 Authors
 -------
@@ -82,17 +55,14 @@ Authors
     * - Name
       - Affiliation
       - Contact
-    * - <Jane Doe>
-      - <Organization / Company>
-      - <jane.doe@example.com>
-    * - <John Smith>
-      - <Organization / Company>
-      - <john.smith@example.com>
+    * - Venkata Ramanaiah Chintha
+      - Independent
+      - chinthave@gmail.com
 
 Keywords
 --------
 
-Lorem, ipsum, dolor, consectetur, adipiscing.
+AI agents, network operations, delegated authority, action-bound approval, pre-change validation, rollback, attribution.
 
 .. raw:: latex
 
@@ -121,22 +91,6 @@ available in the group's terms of reference.
 
 For more news and updates about the TIDA Community, including its supporter organizations,
 please refer to the community's published resources.
-
-.. raw:: latex
-
-    \osiacenternextsection
-
-Note
-----
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
-nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
-deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste natus error sit
-voluptatem accusantium doloremque laudantium.
 
 .. Intellectual Property Rights — section commented out. To restore it, remove the
    leading ".." and the indentation below, and re-add a ".. raw:: latex" block with
@@ -180,10 +134,13 @@ voluptatem accusantium doloremque laudantium.
     :numbered:
     :hidden:
 
-    chapters/01_chapter1
-    chapters/02_chapter2
-    chapters/03_chapter3
-    chapters/04_chapter4/index
-    chapters/05_annex/index
-    chapters/06_appendix/index
-    chapters/07_references
+    chapters/01_identification
+    chapters/02_the_situation
+    chapters/03_actors_and_context
+    chapters/04_theme_relevance
+    chapters/05_requirements
+    chapters/06_assessment_criteria
+    chapters/07_duplication_check
+    chapters/08_maturity
+    chapters/09_ip_and_confidentiality
+    chapters/10_assets

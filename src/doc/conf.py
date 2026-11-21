@@ -5,10 +5,10 @@ source_suffix = {'.rst': 'restructuredtext'}
 master_doc = 'index'
 exclude_patterns = []
 pygments_style = 'colorful'
-project = '<acronym>'
-release = '<version>'
-html_title = "<acronym>"
-author = '<author>'
+project = 'FG-TIDA WG0 use case'
+release = '0.1'
+html_title = "AI agents changing live state in an operator network"
+author = 'Venkata Ramanaiah Chintha'
 
 numfig = True
 
@@ -21,10 +21,10 @@ latex_documents = [
 
 # --- Cover metadata: single source of truth for index.rst (via substitutions)
 # and the LaTeX cover (via \newcommand interpolation below). Edit here.
-cover_title    = '<acronym>'
-cover_series   = '<series or category>'
-cover_subject  = '<subject line>'
-cover_subtitle = '<subtitle of this document>'
+cover_title    = 'AI agents changing live state in an operator network'
+cover_series   = 'FG-TIDA WG0 (UCT) contribution'
+cover_subject  = 'Use case proposal'
+cover_subtitle = 'Bounded authority, action-bound approval, pre-change checks and rollback'
 
 extensions = ['sphinxcontrib.httpdomain','sphinxcontrib.plantuml','sphinxcontrib.openapi', 'sphinx_copybutton']
 # PlantUML command. On CI (GitHub Actions / Read the Docs) the `plantuml` package
@@ -109,10 +109,10 @@ html_theme_options = {
 }
 html_logo = "images/TIDA_logo.png"
 html_show_sourcelink = False
-copyright = '<year>, <author>'
+copyright = '2026, Venkata Ramanaiah Chintha'
 html_context = {'project':project, 'version':release, 'copyright': copyright}
 html_last_updated_fmt = '%b %d, %Y'
-html_extra_path = ['yaml']
+html_extra_path = []
 
 #
 # Latex/PDF Output Configuration
@@ -190,7 +190,7 @@ latex_elements = {
     \if@openright\cleardoublepage\else\clearpage\fi
   }%
   \title{Rec. ITU-T}%
-  \release{<acronym>}%
+  \release{FG-TIDA WG0 use case}%
 }
 
 %% Hide the next \chapter heading. Used to suppress the "Overview" chapter
@@ -368,7 +368,7 @@ def setup(app):
 
 if 'itu' in tags:
     rst_prolog += '''
-.. |osia| replace:: ITU-T <acronym>
+.. |osia| replace:: FG-TIDA WG0 use case
 .. |specification| replace:: recommendation
 .. |chapter| replace:: clause
     '''

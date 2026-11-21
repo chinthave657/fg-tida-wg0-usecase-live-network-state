@@ -1,6 +1,4 @@
-# TIDA Specification Template
-
-<!-- Keep the two sections below in every repository created from this template. Once a work item is created, replace everything below the horizontal line with the metadata of the work item. -->
+# AI agents changing live state in an operator network: bounded authority, action-bound approval, pre-change checks and rollback
 
 ## Propose a new work item
 
@@ -14,26 +12,13 @@ Anything you contribute is offered as input to the Working Group's work and may 
 
 ---
 
-## About this template
+## About this work item
 
-*When a work item is created from this template, replace this whole section with the metadata of the work item (see the skeleton below), a short description, and the link to its published site.*
+- **Type:** use case proposal, submitted as a new work item
+- **Target:** FG-TIDA WG0 (UCT), Use Cases and Terminology
+- **Meeting:** first FG-TIDA meeting, Paris, 30 November to 1 December 2026
+- **Author:** Venkata Ramanaiah Chintha (Independent)
+- **Datatracker record:** FG-TIDA-WG0-040
+- **Also filed as:** https://github.com/fg-tida-wg0/use-cases/issues/65
 
-This is the shared TIDA specification template: one source that builds a modern web page and a print-ready PDF, with support for diagrams and auto-generated API references. The pages below are produced by this repository, so they double as the template's documentation.
-
-**See the template live:** [Web page](https://fg-tida.github.io/spec-template/) · [PDF](https://fg-tida.github.io/spec-template/specification.pdf)
-
-The document sources are in `src/doc/` (front matter in `index.rst`, chapters in `chapters/`). To modify the template or to learn how to build and preview it, see [CONTRIBUTING.md](CONTRIBUTING.md).
-
-Built with [CUTEspecs](https://github.com/cutespecs/cutespecs).
-
-### Metadata skeleton for your work item
-
-| Field | Value |
-| --- | --- |
-| Title | |
-| Acronym | |
-| Authors | |
-| Working Group | |
-| DataTracker record | |
-| Status | |
-| Published site | |
+The document sources are in `src/doc/` (front matter in `index.rst`, chapters in `chapters/`). To build and preview it, see [CONTRIBUTING.md](CONTRIBUTING.md).
