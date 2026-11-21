@@ -39,7 +39,7 @@ History
       - Approval
       - Focus Group
       - Working Group
-    * - 0.1
+    * - 0.2
       - AI agents changing live state in an operator network: bounded authority, action-bound approval, pre-change checks and rollback
       - Submitted, not yet adopted
       - TIDA
@@ -134,13 +134,4 @@ please refer to the community's published resources.
     :numbered:
     :hidden:
 
-    chapters/01_identification
-    chapters/02_the_situation
-    chapters/03_actors_and_context
-    chapters/04_theme_relevance
-    chapters/05_requirements
-    chapters/06_assessment_criteria
-    chapters/07_duplication_check
-    chapters/08_maturity
-    chapters/09_ip_and_confidentiality
-    chapters/10_assets
+    chapters/01_use_case_proposal
