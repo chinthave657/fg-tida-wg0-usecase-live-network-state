@@ -165,7 +165,7 @@ Requirements
       - Must
     * - 2
       - Technical
-      - An operator approval is bound to one specific proposed change, including its target elements and parameter values, so it cannot be reused for a different change.
+      - An operator approval is bound to one specific proposed change, including its target elements, parameter values and change window, so it cannot be reused for a different change or outside that window.
       - Must
     * - 3
       - Technical
@@ -173,7 +173,7 @@ Requirements
       - Must
     * - 4
       - Technical
-      - A participant can request reversal of a change that has already been committed, not only cancellation of work that is still pending.
+      - A participant can request reversal of a change that has already been committed, not only cancellation of work that is still pending. The request, the execution of the reversal and the verification that the earlier state was restored are separate steps.
       - Must
     * - 5
       - Technical
@@ -181,7 +181,7 @@ Requirements
       - Must
     * - 6
       - Technical
-      - Each applied change leaves an auditable record of which agent proposed it, which agent applied it, whose approval it relied on and what validation was done.
+      - Each applied change leaves an auditable record of which agent proposed it, which agent applied it, whose approval it relied on, and each pre-change check by name with its own outcome (satisfied, violated or indeterminate). For a reversal, the record keeps the request, the execution and the verification that state was restored. The record distinguishes "no change was observed" from "no evidence that a change occurred".
       - Must
     * - 7
       - Technical

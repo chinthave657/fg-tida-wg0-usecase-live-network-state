@@ -44,6 +44,11 @@ History
       - Submitted, not yet adopted
       - TIDA
       - WG0 (UCT)
+    * - 0.3
+      - Same document. Requirements 2, 4 and 6 revised following the review by Steven Zhao on WG0 use-cases issue 65.
+      - Submitted, not yet adopted
+      - TIDA
+      - WG0 (UCT)
 
 Authors
 -------

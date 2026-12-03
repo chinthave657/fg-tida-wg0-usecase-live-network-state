@@ -6,7 +6,7 @@ master_doc = 'index'
 exclude_patterns = []
 pygments_style = 'colorful'
 project = 'FG-TIDA WG0 use case'
-release = '0.2'
+release = '0.3'
 html_title = "AI agents changing live state in an operator network"
 author = 'Venkata Ramanaiah Chintha'
 
